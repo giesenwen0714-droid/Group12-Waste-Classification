@@ -1,5 +1,6 @@
 # Group 12 — Background-Robust Waste Classification
 Course: Neural Networks and Deep Learning (1002)
+
 Members: Wen Zixuan (2330031286), Chen Silin (2330025006), Liu Zhanchong (2330026106)
 
 - Report: Group12_Project Report.pdf
